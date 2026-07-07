@@ -1,0 +1,5 @@
+<?php
+function genererRecu($courseId) {
+
+}
+?>
